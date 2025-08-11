@@ -1,4 +1,5 @@
 # Student73
 this is my first git repository
 <br>
-author : Shruti Rai
+author : Shruti Rishu Rai
+
